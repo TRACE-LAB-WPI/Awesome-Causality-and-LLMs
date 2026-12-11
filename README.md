@@ -25,11 +25,13 @@ If you find this collection useful, please cite:
 
 ```bibtex
 @misc{kale2026causalityllms,
-  title  = {Causality and Large Language Models: A Survey of System Design,
-            Capabilities, Trustworthiness, and Applications},
-  author = {Kale, Samar and Bekal, Vineeth and Chadha, Aman and Moraffah, Raha},
-  year   = {2026},
-  note   = {Unpublished manuscript}
+  title        = {Causality and Large Language Models: A Survey of System Design,
+                  Capabilities, Trustworthiness, and Applications},
+  author       = {Kale, Samar and Bekal, Vineeth and Chadha, Aman and Moraffah, Raha},
+  year         = {2026},
+  month        = oct,
+  howpublished = {\url{https://trace-lab-wpi.github.io/Causality-and-LLM/paper/}},
+  note         = {Preprint}
 }
 ```
 
