@@ -16,7 +16,7 @@
 
 This repository accompanies the survey **“Causality and Large Language Models: A Survey of System Design, Capabilities, Trustworthiness, and Applications”** by Samar Kale, Vineeth Bekal, Aman Chadha, and Raha Moraffah.
 
-- **Paper:** unpublished manuscript (link coming soon)
+- **Paper:** [Preprint](https://trace-lab-wpi.github.io/Causality-and-LLM/paper/Causality_and_LLM_Survey.pdf)
 - **Project website:** [Causality and LLM](https://trace-lab-wpi.github.io/Causality-and-LLM/)
 
 ## Reference
